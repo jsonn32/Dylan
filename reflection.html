@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reflective Statement · Dylan Sonn</title>
+  <meta name="description" content="Dylan Sonn's reflective statement on genre, composing, and rhetorical strategies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Dylan Sonn <span>Writing ePortfolio</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="revised-project.html">Revised Project</a></li>
+          <li><a href="artifacts.html">Artifacts</a></li>
+          <li><a href="reflection.html" aria-current="page">Reflection</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow">Reflective statement</p>
+        <h1>What I Learned About Writing</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <article class="prose">
+
+          <div class="todo">
+            <p>Write at least <strong>1,000 polished words</strong> about what you learned about genres, composing, and rhetorical strategies in the major projects. The prompt asks you to:</p>
+            <ul>
+              <li>name one skill or concept you learned by working on the revised project,</li>
+              <li>explain how you learned it and where it shows in the final draft,</li>
+              <li>explain how revising the project sharpened that skill,</li>
+              <li>say how you will use it in writing outside this course.</li>
+            </ul>
+            <p>Put each paragraph in its own <code>&lt;p&gt;</code> inside the <code>reflection-body</code> div below. The counter at the bottom of the page counts only those paragraphs and disappears once you pass 1,000 words.</p>
+          </div>
+
+          <div id="reflection-body">
+            <p>Start your reflective statement here.</p>
+          </div>
+
+          <p class="word-count" id="word-count" hidden></p>
+
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Dylan Sonn</span>
+      <span>Writing ePortfolio · Fall 2026</span>
+    </div>
+  </footer>
+
+  <script>
+    // Shows a word count until the reflection reaches the 1,000-word minimum.
+    (function () {
+      var body = document.getElementById("reflection-body");
+      var badge = document.getElementById("word-count");
+      var words = body.textContent.trim().split(/\s+/).filter(Boolean).length;
+      if (words < 1000) {
+        badge.innerHTML = "Reflection: <b>" + words.toLocaleString() + "</b> / 1,000 words";
+        badge.hidden = false;
+      }
+    })();
+  </script>
+
+</body>
+</html>
