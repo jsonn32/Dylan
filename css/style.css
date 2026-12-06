@@ -278,45 +278,6 @@ p { margin: 0 0 1.25rem; }
   margin-top: 0.5rem;
 }
 
-/* ---------- To-do placeholders (delete these before submitting) ---------- */
-
-.todo {
-  border: 2px dashed var(--lane);
-  background: var(--lane-soft);
-  border-radius: 8px;
-  padding: 1rem 1.25rem;
-  margin: 0 0 1.5rem;
-  font-family: var(--sans);
-  font-size: 0.95rem;
-  line-height: 1.55;
-}
-.todo::before {
-  content: "TO DO · delete this box before submitting";
-  display: block;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: #8a5a00;
-  margin-bottom: 0.4rem;
-}
-.todo p { margin: 0 0 0.6rem; }
-.todo p:last-child, .todo ul:last-child { margin-bottom: 0; }
-.todo ul { margin: 0.25rem 0 0.6rem; padding-left: 1.2rem; }
-
-.word-count {
-  position: sticky;
-  bottom: 1rem;
-  width: fit-content;
-  margin: 2rem auto 0;
-  font-family: var(--sans);
-  font-size: 0.85rem;
-  background: var(--asphalt);
-  color: #fff;
-  padding: 0.45rem 0.9rem;
-  border-radius: 999px;
-}
-.word-count b { color: var(--lane); }
-
 /* ---------- Footer ---------- */
 
 .site-footer {
@@ -348,6 +309,6 @@ p { margin: 0 0 1.25rem; }
 }
 
 @media print {
-  .site-header, .site-nav, .site-footer, .todo, .word-count { display: none; }
+  .site-header, .site-nav, .site-footer { display: none; }
   body { background: #fff; }
 }

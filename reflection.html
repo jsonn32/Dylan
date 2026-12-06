@@ -38,22 +38,9 @@
       <div class="wrap">
         <article class="prose">
 
-          <div class="todo">
-            <p>Write at least <strong>1,000 polished words</strong> about what you learned about genres, composing, and rhetorical strategies in the major projects. The prompt asks you to:</p>
-            <ul>
-              <li>name one skill or concept you learned by working on the revised project,</li>
-              <li>explain how you learned it and where it shows in the final draft,</li>
-              <li>explain how revising the project sharpened that skill,</li>
-              <li>say how you will use it in writing outside this course.</li>
-            </ul>
-            <p>Put each paragraph in its own <code>&lt;p&gt;</code> inside the <code>reflection-body</code> div below. The counter at the bottom of the page counts only those paragraphs and disappears once you pass 1,000 words.</p>
-          </div>
-
           <div id="reflection-body">
-            <p>Start your reflective statement here.</p>
+            <p>The reflective statement will be posted here soon.</p>
           </div>
-
-          <p class="word-count" id="word-count" hidden></p>
 
         </article>
       </div>
@@ -67,18 +54,6 @@
     </div>
   </footer>
 
-  <script>
-    // Shows a word count until the reflection reaches the 1,000-word minimum.
-    (function () {
-      var body = document.getElementById("reflection-body");
-      var badge = document.getElementById("word-count");
-      var words = body.textContent.trim().split(/\s+/).filter(Boolean).length;
-      if (words < 1000) {
-        badge.innerHTML = "Reflection: <b>" + words.toLocaleString() + "</b> / 1,000 words";
-        badge.hidden = false;
-      }
-    })();
-  </script>
 
 </body>
 </html>
